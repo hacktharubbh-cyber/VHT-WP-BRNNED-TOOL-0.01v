@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  background: url("bg1.jpg") no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(103, 0, 143, 0.432);
+  padding: 30px;
+  border-radius: 15px;
+  width: 280px;
+  text-align: center;
+  color: rgb(255, 24, 205);
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  background: rgb(255, 16, 195);
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  border: none;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: rgb(204, 0, 255);
+  color: rgb(0, 0, 0);
+}
+
+h4 {
+  color: rgb(255, 0, 179);
+  margin: 0%;
+  font-family: 'Times New Roman';
+  text-align: center;
+  border-radius: 15px;
+}
+
+h2 {
+  text-shadow: 20px red
+}
